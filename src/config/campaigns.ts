@@ -35,14 +35,14 @@ interface CampaignSettings {
 
 export const campaigns: CampaignSettings = {
   banner: {
-    enabled: true,
+    enabled: false,
     id: "fatcat-ice-cream-december-9",
     heading: "Support SLICE Robotics",
     message: "Come out to Fat Cat Ice Cream on December 9th anytime between 1:00 PM and 9:00 PM to support the team and enjoy some ice cream! Watch the ice cream eating contest at 7:00 PM!",
     button: { type: "link", label: "Learn More", href: "https://fatcathomemadeicecream.com/" },
   },
   popup: {
-    enabled: true,
+    enabled: false,
     id: "fatcat-ice-cream-december-9-popup-1",
     eyebrow: "Support the team",
     heading: "Fat Cat Ice Cream Fundraiser!",
